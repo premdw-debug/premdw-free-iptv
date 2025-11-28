@@ -1,0 +1,70 @@
+#EXTM3U
+
+#EXTINF:-1 group-title="News (India)", DD News
+https://nicls1-lh.akamaihd.net/i/ddnews_1@409133/master.m3u8
+
+#EXTINF:-1 group-title="News (India)", Sansad TV Lok Sabha
+https://playhls.media.nic.in/live/lstvlive.m3u8
+
+#EXTINF:-1 group-title="News (India)", Sansad TV Rajya Sabha
+https://playhls.media.nic.in/live/rstvlive.m3u8
+
+#EXTINF:-1 group-title="News (India)", ABP Live
+https://abplivetv.akamaized.net/hls/live/2043010/abplive/abplive/playlist.m3u8
+
+#EXTINF:-1 group-title="News (India)", India TV
+https://indiatvlivestream-lh.akamaized.net/i/indatvlive_1@178772/index_3_av-p.m3u8
+
+#EXTINF:-1 group-title="News (India)", WION
+https://d3t4l90r7p0rap.cloudfront.net/live/smil:wion.stream.smil/master.m3u8
+
+#EXTINF:-1 group-title="News (India)", NewsX
+https://newsx.livebox.co.in/newsxlivehls/live.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD National
+https://dinesh-1.vercel.app/ddnational.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD India
+https://nicls1-lh.akamaihd.net/i/ddindia_1@409134/master.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD Sahyadri
+https://playhls.media.nic.in/live/ddsahyadri-360p/index.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD Girnar
+https://playhls.media.nic.in/live/ddgirnar-360p/index.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD Odia
+https://playhls.media.nic.in/live/ddodia-360p/index.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD Bangla
+https://playhls.media.nic.in/live/ddbangla-360p/index.m3u8
+
+#EXTINF:-1 group-title="Doordarshan", DD Punjabi
+https://playhls.media.nic.in/live/ddpunjabi-360p/index.m3u8
+
+#EXTINF:-1 group-title="Devotional", Aastha TV
+https://aastha.livebox.co.in/aasthahtstream/live.m3u8
+
+#EXTINF:-1 group-title="Devotional", Sanskar TV
+https://sanskarlive.sanskarkar.com/hls/live.m3u8
+
+#EXTINF:-1 group-title="Devotional", Satsang TV
+https://satsangtv.in/satsangtv.m3u8
+
+#EXTINF:-1 group-title="Music", 9XM
+https://9xm.livebox.co.in/9xm/livestream.m3u8
+
+#EXTINF:-1 group-title="Music", 9X Jalwa
+https://d2e1asnsl7br7b.cloudfront.net/9xjalwa.m3u8
+
+#EXTINF:-1 group-title="International", DW English
+https://dwamdstream104.akamaized.net/hls/live/2015525/dwstream104/index.m3u8
+
+#EXTINF:-1 group-title="International", France 24 English
+https://static.france24.com/live/F24_EN_LO_HLS/live_web.m3u8
+
+#EXTINF:-1 group-title="International", CNA News Asia
+https://d2e1asnsl7br7b.cloudfront.net/7782b9cae4b04325aa9c77c1d37fa5be/index_5.m3u8
+
+#EXTINF:-1 group-title="Test", Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
